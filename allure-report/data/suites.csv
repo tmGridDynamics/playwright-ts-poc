@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1083","verify playwright homepage title","webkit","Wed Nov 05 14:56:43 IST 2025","passed","Wed Nov 05 14:56:44 IST 2025","","UITests/First.spec.ts","",""
+"","925","verify playwright homepage title","chromium","Wed Nov 05 14:56:43 IST 2025","passed","Wed Nov 05 14:56:44 IST 2025","","UITests/First.spec.ts","",""
+"","1453","verify playwright homepage title","firefox","Wed Nov 05 14:56:43 IST 2025","passed","Wed Nov 05 14:56:44 IST 2025","","UITests/First.spec.ts","",""
